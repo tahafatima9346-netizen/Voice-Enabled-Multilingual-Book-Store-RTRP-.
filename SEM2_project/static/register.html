@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> | Voice Book Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="app-page">
+  <div class="bg-layer"></div>
+  <nav class="navbar navbar-expand-lg topbar">
+    <div class="container-fluid topbar-inner">
+      <a class="navbar-brand" href="/"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav nav-links">
+          <li class="nav-item">
+            <a class="nav-link" href="/"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/register"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/login"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link logout-link" href="/"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/catalog"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/cart">Cart</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/add-book"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/buy-rent"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/sell"></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-shell">
+    <section class="panel page-panel">
+      <h1 class="page-title"></h1>
+      <p class="page-copy"></p>
+      <p class="page-copy"></p>
+      <button class="btn ghost" id="registerVoicePromptBtn" type="button"></button>
+      <button class="btn primary" id="registerVoiceInputBtn" type="button"></button>
+      <div id="registerVoiceResult" class="result"></div>
+      <form id="userForm" class="stack auth-form">
+        <input type="text" id="userName" placeholder="" required />
+        <input type="email" id="userEmail" placeholder="" required />
+        <select id="userLang">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+        </select>
+        <button class="btn primary" type="submit"></button>
+      </form>
+      <div id="userResult" class="result"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/static/app.js?v=multilingual-voice-12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
